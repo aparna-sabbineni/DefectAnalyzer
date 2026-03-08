@@ -1,0 +1,25 @@
+{
+  "root_cause": "{",
+  "issue_category": "Unknown",
+  "is_repeated_issue": false,
+  "historical_reference": [],
+  "differences_summary": "No configuration comparison available - only new defect information was provided",
+  "impact_assessment": "Unable to assess impact due to LLM JSON parsing error. Review logs for raw analysis.",
+  "suggested_fixes": [
+    "Review the raw logs manually for detailed error information",
+    "Check system configuration for recent changes",
+    "Verify all required services are running",
+    "Consider switching to OpenAI provider for better JSON compliance"
+  ],
+  "preventive_actions": [
+    "Improve error logging with structured formats",
+    "Add monitoring and alerting",
+    "Use OpenAI provider for more reliable analysis"
+  ],
+  "risk_level": "Medium",
+  "confidence_score": 0.3,
+  "provider": "ollama",
+  "model": "llama2:latest",
+  "defect_id": "defect_20260305_043317",
+  "saved_at": "2026-03-05T04:33:17.978895"
+}

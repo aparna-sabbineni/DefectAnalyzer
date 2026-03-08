@@ -1,0 +1,22 @@
+{
+  "root_cause": "\n{\n\"Primary Root Cause\": \"Insufficient request timeout configuration\",\n\"Repeated Issue\": true,\n\"Configuration Changes Impact\": \"N/A\",\n\"First Failure Point\": \"N/A\",\n\"Issue Category\": \"Configuration\",\n\"Specific, Actionable Fixes\": [\n\"1. Configure the Integration Server to respond within the configured request timeout.\"\n\"2. Review logs manually to identify any potential issues or misconfigurations.\"\n\"3. Implement additional monitoring and alerting to detect and respond to issues quickly.\"\n\"4. Check",
+  "issue_category": "Unknown",
+  "is_repeated_issue": false,
+  "historical_reference": [],
+  "differences_summary": "Analysis incomplete - JSON parsing failed",
+  "impact_assessment": "Unable to assess impact",
+  "suggested_fixes": [
+    "Review logs manually",
+    "Check system configuration"
+  ],
+  "preventive_actions": [
+    "Improve error logging",
+    "Add monitoring"
+  ],
+  "risk_level": "Medium",
+  "confidence_score": 0.3,
+  "provider": "ollama",
+  "model": "llama2:latest",
+  "defect_id": "defect_20260304_151441",
+  "saved_at": "2026-03-04T15:14:41.435834"
+}

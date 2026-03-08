@@ -1,0 +1,22 @@
+{
+  "root_cause": "{\n\"Primary Root Cause\": \"Unknown\",\n\"Repeated Issue\"? true,\n\"Configuration Changes Impact\"? \"Significant\",\n\"First Failure Point\"? \"Production Environment\",\n\"Issue Category\"? \"Security\",\n\"Specific, Actionable Fixes\"? [\n\"1. Implement security patches and updates\",\n\"2. Configure security settings correctly\",\n\"3. Monitor system logs regularly\",\n\"4. Perform security audits and risk assessments\"\n]\n\nRisk Level and Confidence Score: High (80%)\n\nExplanation: Based on the information provided, the primary ",
+  "issue_category": "Unknown",
+  "is_repeated_issue": false,
+  "historical_reference": [],
+  "differences_summary": "Analysis incomplete - JSON parsing failed",
+  "impact_assessment": "Unable to assess impact",
+  "suggested_fixes": [
+    "Review logs manually",
+    "Check system configuration"
+  ],
+  "preventive_actions": [
+    "Improve error logging",
+    "Add monitoring"
+  ],
+  "risk_level": "Medium",
+  "confidence_score": 0.3,
+  "provider": "ollama",
+  "model": "llama2:latest",
+  "defect_id": "defect_20260304_131448",
+  "saved_at": "2026-03-04T13:14:48.638123"
+}

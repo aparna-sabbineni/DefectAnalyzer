@@ -1,0 +1,29 @@
+{
+  "root_cause": "The on-premise Integration Server did not respond within the configured request timeout of 60,000 milliseconds, causing the error 'com.softwareag.is.integrationlive.IntegrationLiveException: Error occurred while executing service HybridIntegration.services:logMessage with request ID 8b6b4297-5c30-4092-a2e4-80a9f4f08769##3623'.",
+  "issue_category": "Configuration",
+  "is_repeated_issue": true,
+  "historical_reference": [
+    "defect_20260304_130701",
+    "defect_20260304_114843",
+    "defect_20260304_124758",
+    "defect_20260304_131408",
+    "defect_20260304_131448"
+  ],
+  "differences_summary": "The current configuration is different from the previous configurations, which may have contributed to the issue.",
+  "impact_assessment": "The issue may have significant business and technical impact, as the on-premise Integration Server not responding within the configured request timeout can result in data loss, system downtime, and other issues.",
+  "suggested_fixes": [
+    "1. Configure the Integration Server to respond within the configured request timeout.",
+    "2. Review the system configuration and logs to identify any potential issues or misconfigurations.",
+    "3. Implement additional monitoring and alerting to detect and respond to issues quickly."
+  ],
+  "preventive_actions": [
+    "1. Regularly review and update the system configuration to ensure it is current and accurate.",
+    "2. Implement redundant or failover mechanisms to mitigate the impact of a single point of failure."
+  ],
+  "risk_level": "High",
+  "confidence_score": 0.8,
+  "provider": "ollama",
+  "model": "llama2:latest",
+  "defect_id": "defect_20260304_132546",
+  "saved_at": "2026-03-04T13:25:46.366606"
+}

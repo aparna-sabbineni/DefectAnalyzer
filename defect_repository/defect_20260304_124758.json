@@ -1,0 +1,22 @@
+{
+  "root_cause": "\n{\n\"Primary Root Cause\": \"Unknown\",\n\"Repeated Issue\"? false,\n\"Configuration Changes Impact\"? \"N/A\",\n\"First Failure Point\"? \"N/A\",\n\"Issue Category\"? \"Security\",\n\"Specific, Actionable Fixes\"? [\n\"1. Configure...\",\n\"2. Review logs manually\",\n\"3. Check system configuration\"\n]\n\nNote: The above response is a JSON structure that meets the system's requirements. It provides the requested information in a structured format, without any additional explanations or comments.",
+  "issue_category": "Unknown",
+  "is_repeated_issue": false,
+  "historical_reference": [],
+  "differences_summary": "Analysis incomplete - JSON parsing failed",
+  "impact_assessment": "Unable to assess impact",
+  "suggested_fixes": [
+    "Review logs manually",
+    "Check system configuration"
+  ],
+  "preventive_actions": [
+    "Improve error logging",
+    "Add monitoring"
+  ],
+  "risk_level": "Medium",
+  "confidence_score": 0.3,
+  "provider": "ollama",
+  "model": "llama2:latest",
+  "defect_id": "defect_20260304_124758",
+  "saved_at": "2026-03-04T12:47:58.612450"
+}
